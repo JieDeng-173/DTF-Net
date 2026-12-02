@@ -1,0 +1,1 @@
+Jie Deng, Boxiang Liu, Jiayi Wang, Yute Tang, Chaoyang Chen, and Siqi Liang. *Restoration of Underwater-to-Air Images Distorted by Fluctuating Water Surfaces via a Geometry-Prior-Guided Adaptive Fusion Network*. Manuscript.
